@@ -1,0 +1,12 @@
+# system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# local only
+.env
+*.log
+__pycache__/
+.netlify/
+.wrangler/

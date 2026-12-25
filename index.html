@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>FlashForge: design, study and print flashcards</title>
+<meta name="description" content="Make flashcards with your own designs, study them with spaced repetition and print them. Runs in your browser, no account needed.">
+<meta name="theme-color" content="#14161a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#/"><img src="favicon.svg" alt="" width="32" height="32">FlashForge</a>
+  <nav aria-label="Main"><a href="#/" data-nav="home">Decks</a><a href="#/progress" data-nav="progress">Progress</a><a href="#/import" data-nav="import">Import</a></nav>
+</header>
+<main id="main" tabindex="-1"><noscript>FlashForge needs JavaScript to run.</noscript></main>
+<footer class="foot"><p>Your cards stay in this browser. Nothing is uploaded, so keep a <a href="#/import">backup file</a> if they matter to you.</p><p>Built by <a href="https://github.com/saifkhancse">Saif Khan</a></p></footer>
+<div id="print" aria-hidden="true"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="tip" role="tooltip" hidden></div>
+<script src="engine.js"></script>
+<script src="designs.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
