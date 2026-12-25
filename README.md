@@ -6,7 +6,7 @@
 
 **Design flashcards, study them at the right time, and print them.**
 
-<img alt="Runs in: your browser" src="https://img.shields.io/badge/Runs_in-your_browser-ffb000?style=flat-square"> <img alt="Account: not needed" src="https://img.shields.io/badge/Account-not_needed-0b6e59?style=flat-square"> <img alt="Languages: English and Bangla" src="https://img.shields.io/badge/Languages-English_and_Bangla-14161a?style=flat-square"> <img alt="Schedule: SM-2" src="https://img.shields.io/badge/Schedule-SM-2-2456d6?style=flat-square">
+<img alt="Runs in: your browser" src="https://img.shields.io/badge/Runs_in-your_browser-ffb000?style=flat-square"> <img alt="Account: not needed" src="https://img.shields.io/badge/Account-not_needed-0b6e59?style=flat-square"> <img alt="Languages: English and Bangla" src="https://img.shields.io/badge/Languages-English_and_Bangla-14161a?style=flat-square"> <img alt="Schedule: SM-2" src="https://img.shields.io/badge/Schedule-SM--2-2456d6?style=flat-square">
 
 ### [Open the app](https://saifkhancse.github.io/flashforge/)
 
@@ -31,15 +31,14 @@ There are no accounts and no server. Your cards stay in your browser.
 
 ## How the schedule works
 
-```mermaid
-flowchart LR
-  A["See the front"] --> B["Turn the card"]
-  B --> C{"How was it?"}
-  C -->|Again| D["Comes back<br/>in this session"]
-  C -->|"Hard, Good, Easy"| E["Comes back<br/>on a later day"]
-  D --> A
-  E --> A
-```
+1. Look at the front and try to answer.
+2. Turn the card.
+3. Say how it went:
+
+| Button | What happens |
+|:---|:---|
+| **Again** | You see the card once more in the same session |
+| **Hard**, **Good** or **Easy** | The card comes back on a later day, and the wait grows as you know it better |
 
 FlashForge uses SM-2, a well-known spaced repetition method. The browser version was checked against the project's original Python version over 22,443 review steps, and every result was the same.
 
